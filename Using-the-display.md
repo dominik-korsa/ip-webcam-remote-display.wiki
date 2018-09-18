@@ -7,4 +7,4 @@ To use visit https://dominik-korsa.github.io/ip-webcam-remote-display/ and click
 3. Enter the port _(`5432` by default)_
 4. Click **Connect**
 
-**Please note:** The display only works in local network.
+**Please note:** The display only works on the local network.
